@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="banks">
+        <item>Vietcombank</item>
+        <item>Agribank</item>
+        <item>BIDV</item>
+        <item>VietinBank</item>
+        <item>Techcombank</item>
+        <item>MB Bank</item>
+        <item>ACB</item>
+        <item>Sacombank</item>
+        <item>VPBank</item>
+    </string-array>
+</resources>
